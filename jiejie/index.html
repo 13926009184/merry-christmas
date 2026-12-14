@@ -691,12 +691,12 @@
       const PINK_WHITE = [255, 226, 250];
       const ICE_WHITE = [255, 246, 214];
       const PALE_BLUE = [255, 213, 128];
-      const FLOOR_YELLOW = [
-        [255, 205, 91],
-        [255, 226, 145],
-        [255, 187, 57],
-        [255, 242, 184],
-        [249, 166, 40]
+      const FLOOR_CYAN = [
+        [38, 196, 208],
+        [96, 224, 232],
+        [22, 168, 182],
+        [168, 244, 248],
+        [12, 142, 156]
       ];
       const FLOOR_PINK = [
         [255, 93, 198],
@@ -712,7 +712,7 @@
         [44, 83, 228],
         [184, 228, 255]
       ];
-      const FLOOR_YELLOW_LIMIT = 0.28;
+      const FLOOR_CYAN_LIMIT = 0.28;
       const FLOOR_PINK_LIMIT = 0.58;
       const FIREWORK_COLORS = [
         { hue: 2, rgb: [255, 84, 94] },
@@ -825,13 +825,13 @@
       }
 
       function floorPaletteFor(radial) {
-        if (radial < FLOOR_YELLOW_LIMIT) return FLOOR_YELLOW;
+        if (radial < FLOOR_CYAN_LIMIT) return FLOOR_CYAN;
         if (radial < FLOOR_PINK_LIMIT) return FLOOR_PINK;
         return FLOOR_BLUE;
       }
 
       function floorAccentFor(radial) {
-        if (radial < FLOOR_YELLOW_LIMIT) return [255, 218, 118];
+        if (radial < FLOOR_CYAN_LIMIT) return [120, 236, 240];
         if (radial < FLOOR_PINK_LIMIT) return [255, 128, 218];
         return [98, 168, 255];
       }
@@ -1613,14 +1613,14 @@
         const bands = [
           {
             inner: 0.005,
-            outer: FLOOR_YELLOW_LIMIT + 0.02,
+            outer: FLOOR_CYAN_LIMIT + 0.02,
             count: 3200,
-            palette: FLOOR_YELLOW,
+            palette: FLOOR_CYAN,
             alpha: [0.18, 0.66],
             size: [0.62, 2.1]
           },
           {
-            inner: FLOOR_YELLOW_LIMIT - 0.02,
+            inner: FLOOR_CYAN_LIMIT - 0.02,
             outer: FLOOR_PINK_LIMIT + 0.02,
             count: 4600,
             palette: FLOOR_PINK,
